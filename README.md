@@ -2,5 +2,5 @@
 
 A Pen created on CodePen.
 
-Original URL: [https://codepen.io/maha-lakshmi-the-animator/pen/EaVzzqY](https://codepen.io/maha-lakshmi-the-animator/pen/EaVzzqY).
+Original URL: [https://github.com/mahalakshmi30032007maha-lab/TNSDC-FWD-DP1.git](https://github.com/mahalakshmi30032007maha-lab/TNSDC-FWD-DP1.git).
 
